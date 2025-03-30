@@ -1,0 +1,9 @@
+Welcome to the BIciosos-P1E2 wiki!
+
+
+Pruebas de facilidad:
+
+https://github.com/user-attachments/assets/d06f6598-5ffd-41b0-aec3-c7f8c9dc6f4d
+
+
+
