@@ -17,7 +17,8 @@ https://www.canva.com/design/DAGjIqj46h4/yV-R4WtmOGegq_G_MXjj-A/edit
 
 
 Documento 
-[Etapa 2 BI.pdf](https://github.com/user-attachments/files/19523598/Etapa.2.BI.pdf)
+[Etapa 2 BI (1).pdf](https://github.com/user-attachments/files/19523619/Etapa.2.BI.1.pdf)
+
 
 
 
