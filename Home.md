@@ -5,5 +5,14 @@ Pruebas de facilidad:
 
 https://github.com/user-attachments/assets/d06f6598-5ffd-41b0-aec3-c7f8c9dc6f4d
 
+Video
+https://youtu.be/UfQOjk0eDAY
+
+Canva
+https://www.canva.com/design/DAGjIqj46h4/yV-R4WtmOGegq_G_MXjj-A/edit
+
+
+Documento 
+
 
 
