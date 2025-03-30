@@ -5,6 +5,10 @@ Pruebas de facilidad:
 
 https://github.com/user-attachments/assets/d06f6598-5ffd-41b0-aec3-c7f8c9dc6f4d
 
+https://github.com/user-attachments/assets/dae1df4e-459d-45c6-aef6-bd9350b48e3d
+
+
+
 Video
 https://youtu.be/UfQOjk0eDAY
 
